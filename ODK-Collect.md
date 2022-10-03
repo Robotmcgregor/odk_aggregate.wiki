@@ -9,6 +9,8 @@ Once the app is online and linked to the NTG PGB-BAS14 ODK Aggregate server you 
 * Upload a finalised form
 * Delete blank form
 
+## How to use ODK Collect
+
 
 
 
