@@ -5,7 +5,7 @@ Open Data Kit (ODK) consists of a collection of open-source software for collect
 ODK within the Rangeland Division envornemnt consists of the following core ODK tools
 
 * ODK Collect
-* ODK Aggregate
+* [ODK Aggregate](https://github.com/Robotmcgregor/odk_aggregate/wiki/ODK-Aggregate)
 * ODK Central (Future use)
 * ODK XLSForm
 * ODK Briefcase (Inactive)
