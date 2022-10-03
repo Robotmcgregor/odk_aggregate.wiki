@@ -18,7 +18,7 @@ Once the app is online and linked to the NTG PGB-BAS14 ODK Aggregate server you 
 ## Link ODK Collect with ODK Aggregate
 1. Ensure you are connected to 002 WI-FI
 2. Open ODK Collect
-3. Click on the habburger menu (top right hand corner
+3. Click on the hamburger menu (top right hand corner
 4. Select General Settings
 5. Select Server Settings
 6. Select Configure Platform Settings
