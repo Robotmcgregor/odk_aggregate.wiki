@@ -1,14 +1,16 @@
 If the device is shared between employees, you must ONLY connect using:
 * a generic account (i.e. odk.user@nt.gov.au)
-* Airwatch MDM Intelegent Hub application.
+* Airwatch MDM Intelegent Hub application (figure 1).
 
-![intune_application_logo](https://github.com/Robotmcgregor/odk_aggregate/blob/main/images/intune_logo.jpg)
+![Intelligent Hub application logo](https://github.com/Robotmcgregor/odk_aggregate/blob/main/images/intelligent_hub_logo.jpg)
+
+Figure 1. Intelligent Hub application icon
 
 If the device in never shared, you are recommended to connect using:
 * your NTG user account
 * intune MDM application
 
-
+![Intune application logo](https://github.com/Robotmcgregor/odk_aggregate/blob/main/images/intelligent_hub_logo.jpg)
 
 # MDM - Intelligent Hub (Airwatch)
 
