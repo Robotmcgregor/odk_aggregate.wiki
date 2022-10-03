@@ -10,6 +10,11 @@ Once the app is online and linked to the NTG PGB-BAS14 ODK Aggregate server you 
 * Delete blank form
 
 ## How to use ODK Collect
+1. Download the ODK Collect app from Google play store, and install the app
+3. Click on the 3 dots at the top-right hand corner.
+4. Thereafter, click on ‘General Settings’ function
+5 In general settings, select ‘Server’
+6. Under the server settings, change the URL to [https://pgb-bas14.nt.gov.au:8443/ODKAggregate](https://pgb-bas14.prod.main.ntgov:8443/ODKAggregate) , proceed to add your username and password (These are Kobo toolbox log in credentials).
 
 
 
