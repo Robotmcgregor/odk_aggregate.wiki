@@ -1,4 +1,4 @@
-ODK Collect is a third-party app that is used in digital data collection using a mobile phone or a tablet. It is designed to work offline, and thereafter can be connected to a cellular network / Wi-Fi for data submission after the data collection. ODK Collect, links via NTG-002 WI-FI to Rangelands Division (DEPWS) ODK Aggregate, hosted on the PGB-BAS14 internal server and allows for the secure collection and transfer of data between an Android mobile device and ODK Aggregate (PostgreSQL database).
+ODK Collect is a third-party app that is used in digital data collection using a mobile phone or a tablet. It is designed to work offline, and thereafter can be connected to a cellular network / Wi-Fi for data submission after the data collection. ODK Collect, links via NTG 002 WI-FI to Rangelands Division (DEPWS) ODK Aggregate . ODK Aggregate is hosted on the PGB-BAS14 internal server and allows for the secure collection and transfer of data between an Android mobile device and ODK Aggregate (PostgreSQL database).
 
 About the application:
 Once the app is online and linked to the NTG PGB-BAS14 ODK Aggregate server you can:
