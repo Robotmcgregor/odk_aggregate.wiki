@@ -26,11 +26,17 @@ Once the app is online and linked to the NTG PGB-BAS14 ODK Aggregate server you 
 5. Select Server Settings
 6. Select Configure Platform Settings
 
-ODK User Generic account
+### ODK User Generic Account
 Enter the following ODK User generic user credentials:
 * URL: [https://pgb-bas14.nt.gov.au:8443/ODKAggregate](https://pgb-bas14.prod.main.ntgov:8443/ODKAggregate)
 * User name: ODKU
 * Password: ODK-user
+
+### Personal NTG User Account
+Enter the following ODK User generic user credentials:
+* URL: [https://pgb-bas14.nt.gov.au:8443/ODKAggregate](https://pgb-bas14.prod.main.ntgov:8443/ODKAggregate)
+* User name: Your NTG User name
+* Password: Your NTG user password
 
 
 
