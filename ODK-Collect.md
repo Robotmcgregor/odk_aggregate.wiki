@@ -11,7 +11,7 @@ Once the app is online and linked to the NTG PGB-BAS14 ODK Aggregate server you 
 
 ## How to install ODK Collect within the NTG environment
 
-* Connect your Android mobile device to NTG 002 WI-FI
+* Connect your Android mobile device to [NTG 002 WI-FI](https://github.com/Robotmcgregor/odk_aggregate/wiki/Connect-mobile-device-to-NTG-002-WI-FI)
 * Install ODK Collect on a mobile device
 * Connect ODK Collect with ODK Aggregate
 * Download required forms
