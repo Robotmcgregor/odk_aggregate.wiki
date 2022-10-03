@@ -10,12 +10,24 @@ Once the app is online [online](https://github.com/Robotmcgregor/odk_aggregate/w
 * Delete blank form
 
 ## How to use ODK Collect
-1. Set up NTG 002 WI-FI and follow the instructions located 
-Download the ODK Collect app from Google play store, and install the app
-3. Click on the 3 dots at the top-right hand corner.
-4. Thereafter, click on ‘General Settings’ function
-5 In general settings, select ‘Server’
-6. Under the server settings, change the URL to [https://pgb-bas14.nt.gov.au:8443/ODKAggregate](https://pgb-bas14.prod.main.ntgov:8443/ODKAggregate) , proceed to add your username and password (These are Kobo toolbox log in credentials).
+1. On the main ODK Collect window, select **'Fill Blank Form'**.
+2. Select the form you wish to complete.
+3. Answer questions(red astrix beside question represents a manditory question).
+4. Swipe left or press next to move to next page.
+5. Swipe right to go back to amend answers
+6. Press the save icon at anytime throughout the form.
+7. Once finished, select **Save form and exit**
+
+**Note:** Only finalise a form once you know no corrections are required.
+
+## Upload Finalised form
+Once back at an NTG building and your device has connected to NTG 002 WI-FI
+1. On the main ODK Collect window, select **'Send Finalised Form'**.
+2. Check mark the form or form's you wish to upload
+3. click on the **'Send Selected button**
+4. Once uploaded the icon will change to a green tick.
+
+
 
 
 
