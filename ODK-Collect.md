@@ -35,8 +35,8 @@ Enter the following ODK User generic user credentials:
 ### Personal NTG User Account
 Enter the following ODK User generic user credentials:
 * URL: [https://pgb-bas14.nt.gov.au:8443/ODKAggregate](https://pgb-bas14.prod.main.ntgov:8443/ODKAggregate)
-* User name: Your NTG User name
-* Password: Your NTG user password
+* Username: Your ODK username
+* Password: Your ODK password
 
 
 
