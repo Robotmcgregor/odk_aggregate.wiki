@@ -14,9 +14,6 @@ Once the app is online and linked to the NTG PGB-BAS14 ODK Aggregate server you 
 * Connect your Android mobile device to [NTG 002 WI-FI](https://github.com/Robotmcgregor/odk_aggregate/wiki/Connect-mobile-device-to-NTG-002-WI-FI)
 * Install ODK Collect on a mobile device
 * Link ODK Collect with [ODK Aggregate](https://github.com/Robotmcgregor/odk_aggregate/wiki/ODK-Aggregate)
-* Download required forms
-* Upload finalised forms
-* Troubleshoot
 
 ## Link ODK Collect with ODK Aggregate
 1. Ensure you are connected to 002 WI-FI
