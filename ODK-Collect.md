@@ -9,4 +9,13 @@ Once the app is online and linked to the NTG PGB-BAS14 ODK Aggregate server you 
 * Upload a finalised form
 * Delete blank form
 
+## How to install ODK Collect within the NTG environment
+
+* Connect your Android mobile device to NTG 002 WI-FI
+* Install ODK Collect on a mobile device
+* Connect ODK Collect with ODK Aggregate
+* Download required forms
+* Upload finalised forms
+* Troubleshoot
+
 
