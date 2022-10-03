@@ -7,6 +7,8 @@ If the device is shared between employees, you must ONLY connect using:
 
 Figure 1. Intelligent Hub application icon
 
+**Note:** for password information for a generic account contact your manager (password is updated monthly).
+
 ## Personal device
 If the device in never shared, you are recommended to connect using:
 * your NTG user account
